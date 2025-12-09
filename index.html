@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casper & Gambini's Nigeria — International All-Day Restaurant Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="h-full antialiased text-zinc-100 bg-neutral-50" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial;">
+  
+  <!-- Navigation -->
+  <nav class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mt-4 mr-auto ml-auto pt-2 pr-20 pb-2 pl-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <span class="text-lg font-medium tracking-tight font-geist text-neutral-100">Casper & Gambini's</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="index.html" class="text-sm transition-colors font-geist text-neutral-100">Home</a>
+          <a href="about.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">About</a>
+          <a href="services.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Services</a>
+          <a href="portfolio.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Gallery</a>
+          <a href="contact.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Contact</a>
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm transition-colors font-geist border-white/10 bg-white/5 text-neutral-100 hover:bg-white/10">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            Reserve Table
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden sm:py-10 pt-20 pb-10">
+    <div class="relative max-w-6xl sm:px6 lg:px-8 min-h-[520px] sm:min-h-[640px] lg:min-h-[760px] flex flex-col bg-neutral-950 bg-[url(assets/images/hero-restaurant.jpg)] bg-cover rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20" style="container-type: inline-size;">
+      <!-- Title at top -->
+      <header class="sm:mb-16 mb-12">
+        <span class="block text-[12vw] sm:text-[10vw] md:text-[8vw] lg:text-[9vw] font-semibold pr-1" style="overflow: hidden; letter-spacing: -0.15em;">
+          <span style="display: inline-block; animation: 0.8s ease-out 0s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">C</span>
+          <span style="display: inline-block; animation: 0.8s ease-out 0.1s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">A</span>
+          <span style="display: inline-block; animation: 0.8s ease-out 0.2s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">S</span>
+          <span style="display: inline-block; animation: 0.8s ease-out 0.3s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">P</span>
+          <span style="display: inline-block; animation: 0.8s ease-out 0.4s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">E</span>
+          <span style="display: inline-block; animation: 0.8s ease-out 0.5s 1 normal forwards running letterSlideIn; transform: translateY(-100%); opacity: 0;" class="tracking-tighter font-geist hover-scale">R</span>
+        </span>
+      </header>
+
+      <!-- Content -->
+      <div class="relative grid grid-cols-1 sm:grid-cols-2 gap-12 sm:gap-16 mt-auto">
+        <!-- Left: descriptor + large CTA -->
+        <div class="flex flex-col justify-between">
+          <div class="hidden sm:block"></div>
+          <div class="flex gap-4 space-y-6 items-start">
+            <div class="mt-1 w-6 h-12 border-l border-b border-white/20 rounded-sm"></div>
+            <div class="space-y-4">
+              <p class="text-sm font-geist text-neutral-300 leading-6">International all-day restaurant-café • Victoria Island & Ikeja</p>
+              <div class="inline-block bg-transparent">
+                <a href="contact.html" class="flex gap-2 ring-1 ring-white/20 hover:bg-white/15 transition-colors text-sm text-neutral-950 font-geist bg-white rounded-full pt-3 pr-6 pb-3 pl-6 items-center justify-center">
+                  Book a Table
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: statement -->
+        <div class="flex items-end">
+          <p class="text-2xl sm:text-3xl font-geist font-light tracking-tight text-neutral-300">
+            We create <span class="font-semibold text-white hover-text-gradient">memorable moments</span> through <span class="text-neutral-400 hover-text-gradient">gourmet meals</span>, <span class="font-semibold text-white hover-text-gradient">award-winning coffee</span>, and <span class="font-semibold text-white hover-text-gradient">signature desserts</span>. Welcome to Casper & Gambini's, where every meal is a celebration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8-Second Video Section -->
+  <section class="sm:py-10 pt-16 pb-16">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="animate-[slideUp_0.6s_ease-out] text-center mb-12">
+        <h2 class="sm:text-7xl text-4xl font-light text-white tracking-tighter font-geist mb-6">Watch Our 8-Second Story</h2>
+        <p class="text-lg max-w-2xl mx-auto font-geist text-neutral-400">Experience the essence of Casper & Gambini's in just 8 seconds</p>
+      </div>
+      <div class="relative overflow-hidden rounded-2xl bg-black/40 border border-white/10">
+        <div class="aspect-video flex items-center justify-center">
+          <video id="storyVideo" class="w-full h-full object-cover" controls>
+            <source src="assets/videos/8-second-story.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <!-- Placeholder if video not loaded -->
+          <div id="videoPlaceholder" class="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-[#dd9a28]/20 to-[#f5b041]/20">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play-circle text-white/60 mb-4">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="10 8 16 12 10 16 10 8"></polygon>
+            </svg>
+            <p class="text-white/80 font-geist">8-Second Story Video</p>
+            <p class="text-white/60 text-sm font-geist mt-2">Place video file: assets/videos/8-second-story.mp4</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Gallery Section -->
+  <section id="gallery" class="sm:py- pt-0 pb-10 scroll-section">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="text-center mb-12 fade-in-up">
+        <h2 class="sm:text-7xl text-4xl font-light text-white tracking-tighter font-geist mb-6">Our Gallery</h2>
+        <p class="text-lg max-w-2xl mx-auto font-geist text-neutral-400">Experience the essence of Casper & Gambini's through our visual journey</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-4 mb-12 fade-in-up" style="animation-delay: 0.2s;">
+        <button class="gallery-filter active px-6 py-3 rounded-full border border-white/10 bg-white/5 text-white font-geist text-sm transition-all duration-300 hover:scale-110 hover:border-[#dd9a28] hover:bg-[#dd9a28]/20 hover:shadow-lg hover:shadow-[#dd9a28]/30" data-filter="all">
+          All
+        </button>
+        <button class="gallery-filter px-6 py-3 rounded-full border border-white/10 bg-white/5 text-neutral-400 font-geist text-sm transition-all duration-300 hover:scale-110 hover:border-[#f5b041] hover:bg-[#f5b041]/20 hover:text-white hover:shadow-lg hover:shadow-[#f5b041]/30" data-filter="food">
+          Food
+        </button>
+        <button class="gallery-filter px-6 py-3 rounded-full border border-white/10 bg-white/5 text-neutral-400 font-geist text-sm transition-all duration-300 hover:scale-110 hover:border-[#c87f0a] hover:bg-[#c87f0a]/20 hover:text-white hover:shadow-lg hover:shadow-[#c87f0a]/30" data-filter="ambiance">
+          Ambiance
+        </button>
+        <button class="gallery-filter px-6 py-3 rounded-full border border-white/10 bg-white/5 text-neutral-400 font-geist text-sm transition-all duration-300 hover:scale-110 hover:border-[#dd9a28] hover:bg-[#dd9a28]/20 hover:text-white hover:shadow-lg hover:shadow-[#dd9a28]/30" data-filter="events">
+          Events
+        </button>
+        <button class="gallery-filter px-6 py-3 rounded-full border border-white/10 bg-white/5 text-neutral-400 font-geist text-sm transition-all duration-300 hover:scale-110 hover:border-[#f5b041] hover:bg-[#f5b041]/20 hover:text-white hover:shadow-lg hover:shadow-[#f5b041]/30" data-filter="drinks">
+          Drinks
+        </button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+        <!-- Gallery items will be dynamically loaded -->
+      </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 backdrop-blur-sm">
+      <button id="closeLightbox" class="absolute top-6 right-6 text-white hover:text-[#f5b041] transition-colors z-10">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x">
+          <path d="M18 6 6 18"></path>
+          <path d="M6 6l12 12"></path>
+        </svg>
+      </button>
+      <button id="prevImage" class="absolute left-6 text-white hover:text-[#dd9a28] transition-colors z-10">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+      </button>
+      <button id="nextImage" class="absolute right-6 text-white hover:text-[#dd9a28] transition-colors z-10">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right">
+          <path d="m9 18 6-6-6-6"></path>
+        </svg>
+      </button>
+      <div class="max-w-6xl mx-auto px-4">
+        <img id="lightboxImage" src="" alt="" class="max-h-[90vh] w-auto mx-auto rounded-2xl shadow-2xl">
+        <p id="lightboxCaption" class="text-center text-white font-geist mt-4 text-lg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview Section -->
+  <section id="capabilities" class="sm:py- pt-0 pb-0">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="animate-[slideUp_0.6s_ease-out] text-center mb-16">
+        <h2 class="sm:text-7xl text-4xl font-light text-white tracking-tighter font-geist mb-6">Our Services</h2>
+        <p class="text-lg max-w-2xl mx-auto font-geist text-neutral-400">Comprehensive dining solutions designed to elevate your experience across every occasion.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Fine Dining -->
+        <div class="rounded-xl border p-6 animate-[slideUp_0.6s_ease-out_0.1s_both] border-white/10 bg-neutral-900/40 flex flex-col">
+          <div class="rounded-lg border p-4 mb-5 relative overflow-hidden border-white/10 bg-white/5">
+            <div class="flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils-crossed" style="color: #dd9a28;">
+                <path d="m15.2 18.4-3.7-3.7c-.8-.8-2-.8-2.8 0L5.3 19.4c-.8.8-.8 2 0 2.8.8.8 2 .8 2.8 0L14.5 18c.8-.8.8-2 0-2.8z"></path>
+                <path d="m8.8 5.6 3.7 3.7c.8.8 2 .8 2.8 0l4.2-4.2c.8-.8.8-2 0-2.8-.8-.8-2-.8-2.8 0L8.8 5.6c-.8.8-.8 2 0 2.8z"></path>
+              </svg>
+            </div>
+          </div>
+          <div class="mt-auto">
+            <h3 class="text-xl font-medium tracking-tight font-geist mb-2">Fine Dining</h3>
+            <p class="text-sm font-geist text-neutral-400">Experience exquisite cuisine crafted by our talented chefs using the finest ingredients and innovative techniques.</p>
+          </div>
+        </div>
+
+        <!-- Event Catering -->
+        <div class="rounded-xl border p-6 animate-[slideUp_0.6s_ease-out_0.2s_both] border-white/10 bg-neutral-900/40 flex flex-col">
+          <div class="rounded-lg border p-4 mb-5 border-white/10 bg-white/5">
+            <div class="flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" style="color: #f5b041;">
+                <path d="M8 2v4"></path>
+                <path d="M16 2v4"></path>
+                <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                <path d="M3 10h18"></path>
+              </svg>
+            </div>
+          </div>
+          <div class="mt-auto">
+            <h3 class="text-xl font-medium tracking-tight font-geist mb-2">Event Catering</h3>
+            <p class="text-sm font-geist text-neutral-400">Make your special occasions unforgettable with our professional catering services tailored to your needs.</p>
+          </div>
+        </div>
+
+        <!-- Private Dining -->
+        <div class="rounded-xl border p-6 animate-[slideUp_0.6s_ease-out_0.3s_both] border-white/10 bg-neutral-900/40 flex flex-col">
+          <div class="rounded-lg border p-4 mb-5 border-white/10 bg-white/5">
+            <div class="flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" style="color: #c87f0a;">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+          <div class="mt-auto">
+            <h3 class="text-xl font-medium tracking-tight font-geist mb-2">Private Dining</h3>
+            <p class="text-sm font-geist text-neutral-400">Host intimate gatherings in our elegantly designed private dining spaces for exclusive experiences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food Menu Section -->
+  <section id="menu" class="sm:py-10 pt-16 pb-16 scroll-section">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="text-center mb-12 fade-in-up">
+        <h2 class="sm:text-7xl text-4xl font-light text-white tracking-tighter font-geist mb-6">Our Menu</h2>
+        <p class="text-lg max-w-2xl mx-auto font-geist text-neutral-400">Exquisite culinary creations crafted with passion and precision</p>
+      </div>
+
+      <!-- Menu Categories -->
+      <div class="space-y-12">
+        <!-- Starters -->
+        <div class="fade-in-up" style="animation-delay: 0.1s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Starters
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Carrot & Ginger Soup</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦4,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Silky carrot soup with ginger, garnished with sliced almonds and pumpkin seeds, served with warm soft bun</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Eggs Benedict</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦6,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Poached eggs, spinach, Hollandaise sauce on freshly baked ciabatta, served with side salad</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Avocado on Pumpernickel</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦5,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Special avocado blend on pumpernickel toast, poached eggs, feta, fresh mint, and cherry tomatoes</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Handcrafted Burgers</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Premium beef patty with fresh vegetables, special sauce, and artisan bun</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Courses -->
+        <div class="fade-in-up" style="animation-delay: 0.2s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Main Courses
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Gourmet Pizzas</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦12,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Artisan pizzas with fresh ingredients, hand-tossed dough, and premium toppings</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Fresh Salads</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Crisp mixed greens with seasonal vegetables, premium dressings, and artisanal cheeses</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Fusion Specialties</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦15,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Asian, Lebanese, and Mexican fusion dishes crafted by international chefs</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Italian Classics</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦14,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Traditional Italian dishes with authentic flavors and premium ingredients</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Chicken Wings</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦9,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Juicy chicken wings with BBQ sauce and toasted sesame seeds</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Gourmet Sandwiches</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦7,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Premium sandwiches on freshly baked bread with gourmet fillings</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="fade-in-up" style="animation-delay: 0.3s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Desserts
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Signature Desserts</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦6,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Our award-winning signature desserts crafted by international pastry chefs</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Tiramisu</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦7,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Classic Italian tiramisu with espresso, mascarpone, and cocoa</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Chocolate Delights</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦7,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Rich chocolate desserts with premium ingredients and artisanal presentation</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Fresh Fruit Tarts</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦6,800</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Seasonal fruit tarts with buttery pastry and light cream</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drinks Menu Section -->
+  <section id="drinks" class="sm:py-10 pt-16 pb-16 scroll-section">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="text-center mb-12 fade-in-up">
+        <h2 class="sm:text-7xl text-4xl font-light text-white tracking-tighter font-geist mb-6">Drinks & Beverages</h2>
+        <p class="text-lg max-w-2xl mx-auto font-geist text-neutral-400">Curated selection of fine wines, cocktails, and premium beverages</p>
+      </div>
+
+      <div class="space-y-12">
+        <!-- Wines -->
+        <div class="fade-in-up" style="animation-delay: 0.1s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Fine Wines
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <div>
+                  <h4 class="text-xl font-medium font-geist text-white">Premium Wine Selection</h4>
+                  <p class="text-xs font-geist text-neutral-500 mt-1">Curated Collection</p>
+                </div>
+                <span class="text-lg font-geist" style="color: #f5b041;">From ₦25,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Fine wines from around the world, carefully selected to complement our menu</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <div>
+                  <h4 class="text-xl font-medium font-geist text-white">Italian Wines</h4>
+                  <p class="text-xs font-geist text-neutral-500 mt-1">Premium Selection</p>
+                </div>
+                <span class="text-lg font-geist" style="color: #f5b041;">From ₦30,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Authentic Italian wines to pair with our Italian specialties</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <div>
+                  <h4 class="text-xl font-medium font-geist text-white">House Wine</h4>
+                  <p class="text-xs font-geist text-neutral-500 mt-1">Red & White</p>
+                </div>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Our house selection, perfect for any meal</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <div>
+                  <h4 class="text-xl font-medium font-geist text-white">Sparkling Wines</h4>
+                  <p class="text-xs font-geist text-neutral-500 mt-1">Celebration Selection</p>
+                </div>
+                <span class="text-lg font-geist" style="color: #f5b041;">From ₦35,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Premium sparkling wines for special occasions</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cocktails -->
+        <div class="fade-in-up" style="animation-delay: 0.2s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Signature Cocktails
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Rhapsody Old Fashioned</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Premium whiskey, bitters, orange peel, and cherry</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Tropical Sunset</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦7,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Rum, pineapple juice, coconut cream, and grenadine</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Lavender Martini</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Gin, lavender syrup, lemon juice, and egg white</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Espresso Martini</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦7,800</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Vodka, espresso, coffee liqueur, and vanilla syrup</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Mojito Royale</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦6,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">White rum, fresh mint, lime, soda, and sugar</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Negroni</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦8,200</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Gin, Campari, sweet vermouth, and orange twist</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Non-Alcoholic -->
+        <div class="fade-in-up" style="animation-delay: 0.3s;">
+          <h3 class="text-3xl font-light text-white tracking-tight font-geist mb-6 flex items-center gap-3">
+            <span class="w-12 h-px bg-gradient-to-r from-[#dd9a28] to-[#f5b041]"></span>
+            Non-Alcoholic Beverages
+            <span class="w-12 h-px bg-gradient-to-l from-[#dd9a28] to-[#f5b041]"></span>
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Fresh Juices</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦3,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Orange, apple, pineapple, watermelon, or mixed</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#f5b041]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#f5b041]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Premium Coffee</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦4,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Espresso, cappuccino, latte, or Americano</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#c87f0a]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#c87f0a]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Mocktails</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦5,500</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Virgin mojito, pina colada, or strawberry daiquiri</p>
+            </div>
+            <div class="menu-item rounded-xl border p-6 border-white/10 bg-neutral-900/40 hover:border-[#dd9a28]/50 hover:bg-neutral-900/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-[#dd9a28]/20">
+              <div class="flex items-start justify-between mb-3">
+                <h4 class="text-xl font-medium font-geist text-white">Premium Teas</h4>
+                <span class="text-lg font-geist" style="color: #f5b041;">₦4,000</span>
+              </div>
+              <p class="text-sm font-geist text-neutral-400">Earl Grey, green tea, chamomile, or herbal blends</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-2xl mr-auto ml-auto mt-10 pt-4 pr-20 pb-4 pl-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="flex items-center gap-3 mb-4 md:mb-0">
+          <span class="text-lg font-medium tracking-tight font-geist">Casper & Gambini's</span>
+        </div>
+        <div class="flex items-center gap-6 text-sm text-neutral-400">
+          <a href="#" class="transition-colors font-geist hover:text-neutral-100">Privacy</a>
+          <a href="#" class="transition-colors font-geist hover:text-neutral-100">Terms</a>
+          <a href="contact.html" class="transition-colors font-geist hover:text-neutral-100">Contact</a>
+          <span class="font-geist">© 2024</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live Chat Widget -->
+  <div id="chatWidget" class="fixed bottom-6 right-6 z-50">
+    <div id="chatButton" class="w-14 h-14 rounded-full flex items-center justify-center cursor-pointer shadow-lg transition-transform hover:scale-110" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22l6-2a9 9 0 0 0 6.9-4"></path>
+      </svg>
+    </div>
+    <div id="chatWindow" class="hidden absolute bottom-20 right-0 w-80 h-96 bg-neutral-950 rounded-2xl border border-white/10 shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-white/10 flex items-center justify-between">
+        <h3 class="font-geist text-white font-medium">Chat with us</h3>
+        <button id="closeChat" class="text-neutral-400 hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"></path><path d="M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="flex items-start gap-2">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm font-geist" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">CG</div>
+          <div class="flex-1">
+            <p class="text-sm font-geist text-neutral-200">Hello! 👋 How can we help you today?</p>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 border-t border-white/10">
+        <input type="text" id="chatInput" placeholder="Type your message..." class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-2 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28]">
+      </div>
+    </div>
+  </div>
+
+  <style>
+    @keyframes letterSlideIn {
+      0% {
+        transform: translateY(-100%);
+        opacity: 0;
+      }
+      50% {
+        opacity: 0.5;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    @keyframes slideUp {
+      from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+      }
+      to { 
+        opacity: 1; 
+        transform: translateY(0); 
+      }
+    }
+  </style>
+
+  <script src="js/chat.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      
+      // Hide video placeholder when video loads
+      const video = document.getElementById('storyVideo');
+      const placeholder = document.getElementById('videoPlaceholder');
+      if (video && placeholder) {
+        video.addEventListener('loadeddata', () => {
+          placeholder.style.display = 'none';
+        });
+      }
+
+      // Add smooth scroll behavior
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+

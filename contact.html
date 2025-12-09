@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us — Casper & Gambini's</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="h-full antialiased text-zinc-100 bg-neutral-50" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial;">
+  
+  <!-- Navigation -->
+  <nav class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mt-4 mr-auto ml-auto pt-2 pr-20 pb-2 pl-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <a href="index.html" class="text-lg font-medium tracking-tight font-geist text-neutral-100">Casper & Gambini's</a>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="index.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Home</a>
+          <a href="about.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">About</a>
+          <a href="services.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Services</a>
+          <a href="portfolio.html" class="text-sm transition-colors font-geist text-neutral-400 hover:text-neutral-100">Gallery</a>
+          <a href="contact.html" class="text-sm transition-colors font-geist text-neutral-100">Contact</a>
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm transition-colors font-geist border-white/10 bg-white/5 text-neutral-100 hover:bg-white/10">
+            Reserve Table
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden sm:py-10 pt-20 pb-10">
+    <div class="relative max-w-6xl sm:px6 lg:px-8 min-h-[400px] flex flex-col bg-neutral-950 bg-[url(assets/images/contact-hero.jpg)] bg-cover rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="relative mt-auto">
+        <h1 class="text-5xl sm:text-7xl font-light text-white tracking-tighter font-geist mb-6">Get In Touch</h1>
+        <p class="text-xl sm:text-2xl font-geist font-light text-neutral-300 max-w-3xl">
+          We'd love to hear from you. Reserve a table, plan an event, or simply say hello.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="sm:py-10 pt-16 pb-16">
+    <div class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-3xl mr-auto ml-auto pt-10 pr-20 pb-10 pl-20">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Contact Form -->
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-light text-white tracking-tighter font-geist mb-6">Send Us a Message</h2>
+          <p class="text-lg font-geist text-neutral-400 mb-8">Fill out the form below and we'll get back to you as soon as possible.</p>
+          
+          <form id="contactForm" class="space-y-6">
+            <div>
+              <label for="fullName" class="block text-sm font-geist text-neutral-300 mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-3 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28] transition-colors" placeholder="John Doe">
+            </div>
+
+            <div>
+              <label for="phoneNumber" class="block text-sm font-geist text-neutral-300 mb-2">Phone Number</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" required class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-3 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28] transition-colors" placeholder="+234 800 000 0000">
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-geist text-neutral-300 mb-2">Email</label>
+              <input type="email" id="email" name="email" required class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-3 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28] transition-colors" placeholder="john@example.com">
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-geist text-neutral-300 mb-2">Message</label>
+              <textarea id="message" name="message" rows="6" required class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-3 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28] transition-colors resize-none" placeholder="Tell us how we can help you..."></textarea>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-geist text-white transition-colors hover:opacity-90" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">
+              Send Message
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+
+            <div id="formMessage" class="hidden text-sm font-geist text-center"></div>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-light text-white tracking-tighter font-geist mb-6">Contact Information</h2>
+          <p class="text-lg font-geist text-neutral-400 mb-8">Visit us, call us, or reach out through any of these channels.</p>
+
+          <div class="space-y-8">
+            <!-- Address -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-medium font-geist text-white mb-2">Address</h3>
+                <p class="text-sm font-geist text-neutral-400 leading-relaxed">
+                  19 Agoro Odiyan Street, Victoria Island, Lagos<br>
+                  Ikeja City Mall, Obafemi Awolowo Way, Alausa, Ikeja, Lagos
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #f5b041, #c87f0a);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-medium font-geist text-white mb-2">Phone</h3>
+                <p class="text-sm font-geist text-neutral-400">
+                  <a href="tel:+2348170011227" class="hover:text-white transition-colors">+234 817 001 1227</a><br>
+                  <a href="tel:+2348170011228" class="hover:text-white transition-colors">+234 817 001 1228</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #c87f0a, #dd9a28);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-medium font-geist text-white mb-2">Email</h3>
+                <p class="text-sm font-geist text-neutral-400">
+                  <a href="mailto:hello@crownect.com" class="hover:text-white transition-colors">hello@crownect.com</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-medium font-geist text-white mb-2">Operating Hours</h3>
+                <div class="text-sm font-geist text-neutral-400 space-y-1">
+                  <p><strong>Victoria Island:</strong> Monday - Sunday: 10:00 AM - 2:00 AM</p>
+                  <p><strong>Ikeja:</strong> Monday - Sunday: 10:00 AM - 11:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative max-w-6xl sm:px-6 lg:px-8 bg-neutral-950 rounded-2xl mr-auto ml-auto mt-10 pt-4 pr-20 pb-4 pl-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="flex items-center gap-3 mb-4 md:mb-0">
+          <span class="text-lg font-medium tracking-tight font-geist">Casper & Gambini's</span>
+        </div>
+        <div class="flex items-center gap-6 text-sm text-neutral-400">
+          <a href="#" class="transition-colors font-geist hover:text-neutral-100">Privacy</a>
+          <a href="#" class="transition-colors font-geist hover:text-neutral-100">Terms</a>
+          <a href="contact.html" class="transition-colors font-geist hover:text-neutral-100">Contact</a>
+          <span class="font-geist">© 2024</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live Chat Widget -->
+  <div id="chatWidget" class="fixed bottom-6 right-6 z-50">
+    <div id="chatButton" class="w-14 h-14 rounded-full flex items-center justify-center cursor-pointer shadow-lg transition-transform hover:scale-110" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22l6-2a9 9 0 0 0 6.9-4"></path>
+      </svg>
+    </div>
+    <div id="chatWindow" class="hidden absolute bottom-20 right-0 w-80 h-96 bg-neutral-950 rounded-2xl border border-white/10 shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-white/10 flex items-center justify-between">
+        <h3 class="font-geist text-white font-medium">Chat with us</h3>
+        <button id="closeChat" class="text-neutral-400 hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"></path><path d="M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="flex items-start gap-2">
+          <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm font-geist" style="background: linear-gradient(135deg, #dd9a28, #f5b041);">CG</div>
+          <div class="flex-1">
+            <p class="text-sm font-geist text-neutral-200">Hello! 👋 How can we help you today?</p>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 border-t border-white/10">
+        <input type="text" id="chatInput" placeholder="Type your message..." class="w-full bg-neutral-900 border border-white/10 rounded-lg px-4 py-2 text-sm font-geist text-white placeholder-neutral-500 focus:outline-none focus:border-[#dd9a28]">
+      </div>
+    </div>
+  </div>
+
+  <script src="js/chat.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
+
